@@ -22,6 +22,8 @@
     "env:push": "node scripts/push-env-to-vercel.mjs",
     "keys": "node scripts/keys.mjs",
     "doctor": "node scripts/doctor.mjs",
+    "canvas:key": "node scripts/canvas-key.mjs",
+    "canvas:sync": "node scripts/canvas-sync.mjs",
     "clean": "node scripts/clean.mjs",
     "nuke": "node scripts/clean.mjs --all"
   },
